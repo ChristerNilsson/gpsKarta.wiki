@@ -10,12 +10,12 @@
   * Use F12 to find the bitmap coordinates
   * Reference points must be found on Google Maps
     * Click on Google Map to find lat and long
-    * Swap lat and long 
+    * Swap lat and long
     * Examples
-      * Brotorp House
-      * Bergstigen/Klisätravägen
+      * Houses
+      * Road Junctions
       * Bridges
-      * Hellas Tennis court
+      * Small islands
   * Update the .json file
     * Image file
     * bmp
