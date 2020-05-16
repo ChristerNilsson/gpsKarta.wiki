@@ -1,2 +1,2 @@
-[[Information]]
-[[Build]]
+* [[Information]]
+* [[Build]]
