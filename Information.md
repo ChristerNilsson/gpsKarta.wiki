@@ -10,7 +10,7 @@ Du börjar vid Skarpnäcks T-bana.
   * Den största cirkeln är äldst, fem sekunder gammal
   * De växer som ringarna på vattnet
 
-# Första kontrollen har beteckningen 11. 
+### Första kontrollen har beteckningen 11. 
 
 Klicka på den
 
@@ -23,10 +23,10 @@ Ställ in kompassens rörliga skiva på denna bäring.
 
 Gå i den riktningen.
 
-# Andra kontrollen har beteckningen A
+### Andra kontrollen har beteckningen A
 
-# Tredje kontrollen har beteckningen B
+### Tredje kontrollen har beteckningen B
 
-# Fjärde kontrollen har beteckningen 11
+### Fjärde kontrollen har beteckningen 11
 
 Du är nu tillbaks där du började, vid Skarpnäcks T-bana
