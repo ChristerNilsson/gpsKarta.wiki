@@ -3,13 +3,13 @@ Använd din Android-telefon!
 * p5dojo | Links | gpsKarta
 * Skarpnäck
 
-Du börjar vid Skarpnäcks T-bana.
+Du börjar vid Skarpnäcks T-bana
 
 * De fem cirklarna anger din **position**
   * Minsta cirkeln är den senaste, en sekund gammal
   * Den största cirkeln är äldst, fem sekunder gammal
   * De växer som ringarna på vattnet
-* Du kan hitta målet med hjälp din position, men det går snabbare att använda en **kompass**.
+* Du kan hitta målet med hjälp din position, men det går snabbare att använda en **kompass**
 
 ### Första kontrollen har beteckningen 11
 
@@ -17,17 +17,17 @@ Klicka på den
 
 Du får nu reda på **bäring** och **avstånd**, högst upp på din skärm
 
-Du kan kan även höra en röst som läser upp bäringar och avstånd, när du närmar dig målet.
-* Bäringar anges med två siffror, precis som landningsbanorna på flygplatser.
-  * T ex betyder _zero niner_ 90 **grader**. 
+Du kan kan även höra en röst som läser upp bäringar och avstånd, när du närmar dig målet
+* Bäringar anges med två siffror, precis som landningsbanorna på flygplatser
+  * T ex betyder _zero niner_ 90 **grader**
 * Avstånd anges med ett tal
-  * T ex _300_ som betyder 300 **meter**.
+  * T ex _300_ som betyder 300 **meter**
 
 För varje meter du närmar dig målet hörs ett **mynt**
 
 För varje meter du fjärmar dig målet hörs en **explosion**
 
-Ställ in kompassens rörliga skiva på denna bäring.
+Ställ in kompassens rörliga skiva på denna bäring
 ![]()
 
 Gå i den riktningen.
