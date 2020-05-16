@@ -9,7 +9,7 @@ Du börjar vid Skarpnäcks T-bana
   * Minsta cirkeln är den senaste, en sekund gammal
   * Den största cirkeln är äldst, fem sekunder gammal
   * De växer som ringarna på vattnet
-* Du kan hitta målet med hjälp av din position, men det går snabbare att använda en **kompass**
+* Du kan hitta målet med hjälp av din position, men det går snabbare att använda en [kompass](https://www.youtube.com/watch?v=SHjSZmmh-I8)
 
 ### Första kontrollen har beteckningen 11
 
