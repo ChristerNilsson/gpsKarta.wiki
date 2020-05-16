@@ -10,7 +10,7 @@ Du börjar vid Skarpnäcks T-bana.
   * Den största cirkeln är äldst, fem sekunder gammal
   * De växer som ringarna på vattnet
 
-### Första kontrollen har beteckningen 11. 
+### Första kontrollen har beteckningen 11
 
 Klicka på den
 
