@@ -23,7 +23,7 @@ Du får nu reda på **bäring** och **avstånd**, högst upp på din skärm
 
 Du kan kan även höra en röst som läser upp bäringar och avstånd, när du närmar dig målet
 * Bäringar anges med två siffror, precis som landningsbanorna på flygplatser
-  * T ex betyder _two eight_ 280 **grader**
+  * T ex betyder _two eight_ 280 **grader**, nästan rakt västerut
 ![Runway](https://github.com/ChristerNilsson/gpsKarta/blob/master/Runway.jpg)
 * Avstånd anges med ett tal
   * T ex _300_ som betyder 300 **meter**
