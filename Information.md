@@ -2,10 +2,10 @@
 * 20A
 
 Vi ska gå från Stenen (H) 
-![Stenen](Stenen.png)
+![Stenen](https://github.com/ChristerNilsson/gpsKarta/blob/master/Stenen.png)
 
 till Masten (D)
-![Masten](Masten.png)
+![Masten](https://github.com/ChristerNilsson/gpsKarta/blob/master/Masten.png)
 
 * Klicka på H
 
