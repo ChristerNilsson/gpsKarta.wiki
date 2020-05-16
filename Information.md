@@ -34,7 +34,7 @@ Ställ in kompassens rörliga skiva på denna bäring, t ex 108 grader
 Vrid på dig tills de två röda pilarna överensstämmer.
 
 Gå i riktningen som kompassen pekar ut. 
-Du behöver inte följa riktningen slaviskt. Finns det en stig som avviker mindre än 45 grader brukar jag hålla mig till den.
+Du behöver inte följa riktningen slaviskt. Finns det en stig som avviker mindre än 45 grader brukar jag hålla mig till den. Bättre det än att traska genom tät granskog.
 
 ### Andra kontrollen har beteckningen A
 
