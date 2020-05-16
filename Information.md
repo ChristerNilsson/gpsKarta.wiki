@@ -15,7 +15,7 @@ Du börjar vid Skarpnäcks T-bana.
 
 Klicka på den
 
-Du får nu reda på **bäring **och **avstånd**, högst upp på din skärm
+Du får nu reda på **bäring** och **avstånd**, högst upp på din skärm
 
 Du kan kan även höra en röst som läser upp bäringar och avstånd, när du närmar dig målet.
 * Bäringar anges med två siffror, precis som landningsbanorna på flygplatser.
