@@ -1,7 +1,11 @@
 * p5dojo | Links | gpsKarta
 * 20A
 
-Vi ska gå från Stenen (H) till Masten (D)
+Vi ska gå från Stenen (H) 
+![Stenen](Stenen.png)
+
+till Masten (D)
+![Masten](Masten.png)
 
 * Klicka på H
 
