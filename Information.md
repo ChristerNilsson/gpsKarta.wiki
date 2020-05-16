@@ -20,9 +20,9 @@ Du kan kan även höra en röst som läser upp bäringar och avstånd, när du n
 Bäringar anges med två siffror, precis som landningsbanorna på flygplatser.
 T ex betyder "zero niner" 90 grader. Avstånd anges i meter, t ex "three hundred"
 
-För varje meter du närmar dig målet hörs ett [mynt](https://github.com/ChristerNilsson/gpsKarta/blob/master/soundUp.wav).
+För varje meter du närmar dig målet hörs ett mynt
 
-För varje meter du fjärmar dig målet hörs en [explosion](https://github.com/ChristerNilsson/gpsKarta/blob/master/soundDown.wav).
+För varje meter du fjärmar dig målet hörs en explosion
 
 Ställ in kompassens rörliga skiva på denna bäring.
 ![]()
