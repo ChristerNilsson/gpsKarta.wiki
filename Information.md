@@ -19,6 +19,7 @@ Du får nu reda på **bäring** och **avstånd**, högst upp på din skärm
 
 * För varje meter du närmar dig målet hörs ett **mynt**
 * För varje meter du fjärmar dig målet hörs en **explosion**
+* Hör du ingenting, går du troligen i en cirkel runt målet.
 
 Du kan kan även höra en röst som läser upp bäringar och avstånd, när du närmar dig målet
 * Bäringar anges med två siffror, precis som landningsbanorna på flygplatser
