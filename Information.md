@@ -35,6 +35,7 @@ Vrid på dig tills de två röda pilarna överensstämmer.
 
 Gå i riktningen som kompassen pekar ut. 
 Du behöver inte följa riktningen slaviskt. Finns det en stig som avviker mindre än 45 grader brukar jag hålla mig till den. Bättre det än att traska genom tät granskog. Dyker det upp ett berg, ett träsk eller en sjö kan det vara smartare att gå runt om. Använd kartan för att avgöra om du ska gå på vänster eller höger sida om hindret.
+![Ulvsjön](https://github.com/ChristerNilsson/gpsKarta/blob/master/47.png)
 
 ### Andra kontrollen har beteckningen A
 
