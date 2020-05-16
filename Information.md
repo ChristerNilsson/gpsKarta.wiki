@@ -27,7 +27,7 @@ För varje meter du närmar dig målet hörs ett **mynt**
 
 För varje meter du fjärmar dig målet hörs en **explosion**
 
-Ställ in kompassens rörliga skiva på denna bäring
+Ställ in kompassens rörliga skiva på denna bäring, t ex 108 grader
 ![Kompass](https://github.com/ChristerNilsson/gpsKarta/blob/master/kompass.png)
 
 Gå i den riktningen.
