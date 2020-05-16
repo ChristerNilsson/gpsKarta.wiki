@@ -17,16 +17,15 @@ Klicka på den
 
 Du får nu reda på **bäring** och **avstånd**, högst upp på din skärm
 
+* För varje meter du närmar dig målet hörs ett **mynt**
+* För varje meter du fjärmar dig målet hörs en **explosion**
+
 Du kan kan även höra en röst som läser upp bäringar och avstånd, när du närmar dig målet
 * Bäringar anges med två siffror, precis som landningsbanorna på flygplatser
   * T ex betyder _zero niner_ 90 **grader**
 ![Runway](https://github.com/ChristerNilsson/gpsKarta/blob/master/Runway.jpg)
 * Avstånd anges med ett tal
   * T ex _300_ som betyder 300 **meter**
-
-För varje meter du närmar dig målet hörs ett **mynt**
-
-För varje meter du fjärmar dig målet hörs en **explosion**
 
 Ställ in kompassens rörliga skiva på denna bäring, t ex 108 grader
 ![Kompass](https://github.com/ChristerNilsson/gpsKarta/blob/master/kompass.png)
