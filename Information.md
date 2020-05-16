@@ -1,24 +1,32 @@
+Använd din Android-telefon!
+
 * p5dojo | Links | gpsKarta
-* 20A
+* Skarpnäck
 
-Vi ska gå till Stenen (H) 
-![Stenen](https://github.com/ChristerNilsson/gpsKarta/blob/master/Stenen.png)
+Du börjar vid Skarpnäcks T-bana.
 
-* Klicka på H
+* De fem cirklarna anger din position
+  * Minsta cirkeln är den senaste, en sekund gammal
+  * Den största cirkeln är äldst, fem sekunder gammal
+  * De växer som ringarna på vattnet
+
+# Första kontrollen har beteckningen 11. 
+
+Klicka på den
 
 Du får nu reda på bäring och avstånd.
 
 Bäring anges med två siffror, precis som landningsbanor. 
 T ex betyder "zero niner" 90 grader. Avstånd anges i meter, t ex "three hundred"
 
-Ställ in kompassens rörliga skiva på bäringen.
+Ställ in kompassens rörliga skiva på denna bäring.
 
 Gå i den riktningen.
 
-* De fem cirklarna anger din position. 
-  * Minsta cirkeln är den senaste, noll sekunder gammal.
-  * Den största cirkeln är äldst, fem sekunder gammal
+# Andra kontrollen har beteckningen A
 
-Gå därefter till Masten (D)
-![Masten](https://github.com/ChristerNilsson/gpsKarta/blob/master/Masten.png)
+# Tredje kontrollen har beteckningen B
 
+# Fjärde kontrollen har beteckningen 11
+
+Du är nu tillbaks där du började, vid Skarpnäcks T-bana
