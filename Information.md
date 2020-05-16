@@ -30,7 +30,9 @@ För varje meter du fjärmar dig målet hörs en **explosion**
 Ställ in kompassens rörliga skiva på denna bäring, t ex 108 grader
 ![Kompass](https://github.com/ChristerNilsson/gpsKarta/blob/master/kompass.png)
 
-Gå i den riktningen.
+Vrid på dig tills de två röda pilarna överensstämmer.
+
+Gå i riktningen som kompassen pekar ut. 
 
 ### Andra kontrollen har beteckningen A
 
