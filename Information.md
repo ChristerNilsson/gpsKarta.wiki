@@ -21,7 +21,7 @@ Du kan kan även höra en röst som läser upp bäringar och avstånd, när du n
 * Bäringar anges med två siffror, precis som landningsbanorna på flygplatser.
   * T ex betyder _zero niner_ 90 **grader**. 
 * Avstånd anges med ett tal
-  * T ex _300 _som betyder 300 **meter**.
+  * T ex _300_ som betyder 300 **meter**.
 
 För varje meter du närmar dig målet hörs ett **mynt**
 
