@@ -12,8 +12,8 @@ till Masten (D)
 Du får nu reda på bäring och avstånd.
 
 Bäring anges med två siffror, precis som landningsbanor. 
-T ex betyder "etta tvåa" 120 grader. Avstånd anges i meter, t ex "300"
+T ex betyder "zero niner" 90 grader. Avstånd anges i meter, t ex "three hundred"
 
-Ställ in kompassen rörliga skiva på bäringen.
+Ställ in kompassens rörliga skiva på bäringen.
 
 Gå i den riktningen.
