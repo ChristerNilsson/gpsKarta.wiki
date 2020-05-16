@@ -14,12 +14,18 @@ Du börjar vid Skarpnäcks T-bana.
 
 Klicka på den
 
-Du får nu reda på bäring och avstånd.
+Du får nu reda på bäring och avstånd, högst upp på din skärm
 
-Bäring anges med två siffror, precis som landningsbanor. 
+Du kan kan även höra en röst som läser upp bäringar och avstånd, när du närmar dig målet.
+Bäringar anges med två siffror, precis som landningsbanorna på flygplatser.
 T ex betyder "zero niner" 90 grader. Avstånd anges i meter, t ex "three hundred"
 
+För varje meter du närmar dig målet hörs ett [mynt]().
+
+För varje meter du fjärmar dig målet hörs en [explosion]().
+
 Ställ in kompassens rörliga skiva på denna bäring.
+![]()
 
 Gå i den riktningen.
 
